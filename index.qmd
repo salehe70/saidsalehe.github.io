@@ -1,11 +1,26 @@
 ---
 title: "Said Salehe"
+about:
+  template: jolla
+  image: images/Salehe.jpg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/salehe70
 ---
 
-This is a Quarto website.
+## PhD Candidate in Brain, Behaviour, & Environment (BBE)
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Department of Environmental Health Science
 
-```{r}
-1 + 1
-```
+Florida International University
+
+## Education
+
+PhD (Candidate), Florida International University (USA) \| 2021-2026
+
+MPH-EHS, Florida International University (USA) \| 2018-2020
+
+MPH, University of Aberdeen (U.K) \| 2017-2018
+
+B.Sc EHS, MUHAS (Tanzania) \| 2010-2013

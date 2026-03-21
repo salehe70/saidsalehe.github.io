@@ -1,0 +1,19 @@
+---
+title: "Trainings"
+---
+
+## Attended Advanced Training's
+
+-   [Computational Genomics CSHL](https://meetings.cshl.edu/courses.aspx?course=C-ECG) \| 2024
+
+-   [RNA-seq data analysis with R/Bioconductor](https://www.physalia-courses.org/courses-workshops/course19/) \| 2025
+
+## Planned Trainings
+
+-   Statistical Analysis of Genome Scale Data |2026
+
+-   Advanced Techniques in Molecular Neuroscience |2026
+
+-   Single Cell & Spatial Transcriptomics Analysis |2026
+
+-   CSAMA: Statistics and Computing in Genome Data Science |2027

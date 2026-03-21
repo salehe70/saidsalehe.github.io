@@ -8,7 +8,11 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - Trainings.qmd
+      - Research Projects.qmd
+      - Publications.qmd
+      - Grants_Fellowships.qmd
+      - Spotlights.qmd
 
 format:
   html:

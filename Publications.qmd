@@ -1,0 +1,27 @@
+---
+title: "Publications"
+---
+
+## Preprints
+
+Yanhao Lai, Rebecca Z. Fan, Harry J. Brown, **Said S. Salehe**, Ethan K. Tieu & Kim Tieu. [DRP1 induces neuroinflammation via transcriptional regulation of NF-ĸB](https://www.biorxiv.org/content/10.1101/2025.09.02.673863v1). bioRxiv.
+
+Harry J. Brown, Rebecca Z. Fan, Riley Bell, **Said S. Salehe**, Carlos Martínez Martínez, Yanhao Lai & Kim Tieu. [Imbalanced mitochondrial dynamics in human PD and α-synuclein mouse brains](https://www.biorxiv.org/content/10.1101/2025.01.27.635175v1)[.](https://www.sciencedirect.com/science/article/pii/S0969996125001925?via%3Dihub) bioRxiv.
+
+Rebecca Z. Fan, Carolina Sportelli, Yanhao Lai, **Said S. Salehe**, Jennifer R. Pinnell, Jason R. Richardson, Shouqing Luo & Kim Tieu. [A partial Drp1 knockout improves autophagy flux independent of mitochondrial function](https://www.biorxiv.org/content/10.1101/2023.06.29.547095v1). bioRxiv.
+
+## Peer Reviewed Publications
+
+## 2026
+
+Yanhao Lai, Rebecca Z. Fan, Harry J. Brown, **Said S. Salehe**, Ethan K. Tieu & Kim Tieu. [**DRP1 induces neuroinflammation via transcriptional regulation of NF-ĸB**](https://www.nature.com/articles/s41467-026-70780-x). nature communications.
+
+## 2025
+
+Harry J. Brown, Rebecca Z. Fan, Riley Bell, **Said S. Salehe**, Carlos Martínez Martínez, Yanhao Lai & Kim Tieu. [Imbalanced mitochondrial dynamics in human PD and α-synuclein mouse brains.](https://www.sciencedirect.com/science/article/pii/S0969996125001925?via%3Dihub) Neurobiology of Disease.
+
+## 2024
+
+Rebecca Z. Fan, Carolina Sportelli, Yanhao Lai, **Said S. Salehe**, Jennifer R. Pinnell, Harry J. Brown, Jason R. Richardson, Shouqing Luo & Kim Tieu. [A partial Drp1 knockout improves autophagy flux independent of mitochondrial function](https://link.springer.com/article/10.1186/s13024-024-00708-w). Molecular Neurodegeneration.
+
+Kim Tieu, **Said S. Salehe,** andHarry J. Brown. [Toxin-Induced Animal Models of Parkinson's Disease](https://perspectivesinmedicine.cshlp.org/content/15/3/a041643)**.** Cold Spring Harbor Perspectives in Medicine

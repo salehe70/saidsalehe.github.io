@@ -1,16 +1,163 @@
 [
   {
+    "objectID": "Trainings.html",
+    "href": "Trainings.html",
+    "title": "Trainings",
+    "section": "",
+    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025"
+  },
+  {
+    "objectID": "Trainings.html#attended-trainings",
+    "href": "Trainings.html#attended-trainings",
+    "title": "Trainings",
+    "section": "",
+    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025"
+  },
+  {
+    "objectID": "Trainings.html#planning-to-attend",
+    "href": "Trainings.html#planning-to-attend",
+    "title": "Trainings",
+    "section": "Planning to Attend",
+    "text": "Planning to Attend\n\nStatistical Analysis of Genome Scale Data\nAdvanced Techniques in Molecular Neuroscience\nSingle Cell & Spatial Transcriptomics Analysis\nCSAMA: Statistics and Computing in Genome Data Science"
+  },
+  {
+    "objectID": "Research Projects.html#the-biology-of-aging",
+    "href": "Research Projects.html#the-biology-of-aging",
+    "title": "Research",
+    "section": "The Biology of Aging",
+    "text": "The Biology of Aging\nAging remains the primary driver of nearly all chronic diseases. My doctoral research investigated the therapeutic potential of partial DRP1 knockout in the aging brain. This work followed two primary trajectories:\n\nElucidating the mechanisms of DRP1-mediated lipid droplet accumulation.\nInvestigating the role of DRP1 in inflammation-driven synaptic pruning.\n\nCurrently, my work focuses on identifying the “molecular inflection points”—the earliest detectable cellular shifts that transition a system from healthy aging to pathological decline pathological aging."
+  },
+  {
+    "objectID": "Research Projects.html#neurodegenerative-diseases-systems-biology",
+    "href": "Research Projects.html#neurodegenerative-diseases-systems-biology",
+    "title": "Research",
+    "section": "Neurodegenerative Diseases & Systems Biology",
+    "text": "Neurodegenerative Diseases & Systems Biology\nA critical barrier to developing disease-modifying therapies is our “snapshot” understanding of pathophysiology; most data capture a single point in a disease’s natural history. To uncover the core biological underpinnings of neurodegeneration, I utilize single-cell trajectory analysis and spatial transcriptomics to reconstruct the temporal and spatial landscapes of disease progression. By integrating these with cellular molecular recording techniques, I aim to determine exactly when and how healthy cells deviate toward a neurodegenerative path. The goal is to identify high-fidelity early diagnostic biomarkers and novel points for therapeutic intervention."
+  },
+  {
+    "objectID": "Research Projects.html#gene-environment-interactions-gxe",
+    "href": "Research Projects.html#gene-environment-interactions-gxe",
+    "title": "Research",
+    "section": "Gene-Environment Interactions (GxE)",
+    "text": "Gene-Environment Interactions (GxE)\nGiven that approximately 90% of major chronic diseases are sporadic rather than purely genetic, understanding environmental influence is paramount. My research explores how the “exposome”—including pesticides, industrial chemicals, and heavy metals—interacts with genetic predispositions to accelerate neurodegenerative pathology. I am particularly interested in how these environmental stressors trigger the molecular shifts unique to specific disease or group of disorders, effectively bridging the gap between environmental exposure and clinical symptoms."
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Said Salehe",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Department of Environmental Health Science\nFlorida International University"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "index.html#phd-candidate-in-brain-behaviour-environment-bbe",
+    "href": "index.html#phd-candidate-in-brain-behaviour-environment-bbe",
+    "title": "Said Salehe",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "Department of Environmental Health Science\nFlorida International University"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Said Salehe",
+    "section": "Education",
+    "text": "Education\nPhD (Candidate), Florida International University (USA) | 2021-2026\nMPH-EHS, Florida International University (USA) | 2018-2020\nMPH, University of Aberdeen (U.K) | 2017-2018\nB.Sc EHS, MUHAS (Tanzania) | 2010-2013"
+  },
+  {
+    "objectID": "Grants_Fellowships.html",
+    "href": "Grants_Fellowships.html",
+    "title": "Grants/Awards",
+    "section": "",
+    "text": "N/A"
+  },
+  {
+    "objectID": "Grants_Fellowships.html#research-grants",
+    "href": "Grants_Fellowships.html#research-grants",
+    "title": "Grants/Awards",
+    "section": "",
+    "text": "N/A"
+  },
+  {
+    "objectID": "Grants_Fellowships.html#training-grants",
+    "href": "Grants_Fellowships.html#training-grants",
+    "title": "Grants/Awards",
+    "section": "Training Grants",
+    "text": "Training Grants\nIBRO Neuroscience Training Grant (NTG25-8090802403)"
+  },
+  {
+    "objectID": "Grants_Fellowships.html#traval-awards",
+    "href": "Grants_Fellowships.html#traval-awards",
+    "title": "Grants/Awards",
+    "section": "Traval Awards",
+    "text": "Traval Awards\nTrainee Professional Development Award (Society for Neuroscience) |2024"
+  },
+  {
+    "objectID": "Grants_Fellowships.html#fellowship",
+    "href": "Grants_Fellowships.html#fellowship",
+    "title": "Grants/Awards",
+    "section": "Fellowship",
+    "text": "Fellowship\nFIU HDI Fellowship | 2025-2027\nFulbright Foreign Student Program (MPH EHS) | 2018-2020\nCommonwealth Shared Scholarship (MPH) | 2017-2018"
+  },
+  {
+    "objectID": "Publications.html",
+    "href": "Publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Yanhao Lai, Rebecca Z. Fan, Harry J. Brown, Said S. Salehe, Ethan K. Tieu & Kim Tieu. DRP1 induces neuroinflammation via transcriptional regulation of NF-ĸB. bioRxiv.\nHarry J. Brown, Rebecca Z. Fan, Riley Bell, Said S. Salehe, Carlos Martínez Martínez, Yanhao Lai & Kim Tieu. Imbalanced mitochondrial dynamics in human PD and α-synuclein mouse brains. bioRxiv.\nRebecca Z. Fan, Carolina Sportelli, Yanhao Lai, Said S. Salehe, Jennifer R. Pinnell, Jason R. Richardson, Shouqing Luo & Kim Tieu. A partial Drp1 knockout improves autophagy flux independent of mitochondrial function. bioRxiv."
+  },
+  {
+    "objectID": "Publications.html#preprints",
+    "href": "Publications.html#preprints",
+    "title": "Publications",
+    "section": "",
+    "text": "Yanhao Lai, Rebecca Z. Fan, Harry J. Brown, Said S. Salehe, Ethan K. Tieu & Kim Tieu. DRP1 induces neuroinflammation via transcriptional regulation of NF-ĸB. bioRxiv.\nHarry J. Brown, Rebecca Z. Fan, Riley Bell, Said S. Salehe, Carlos Martínez Martínez, Yanhao Lai & Kim Tieu. Imbalanced mitochondrial dynamics in human PD and α-synuclein mouse brains. bioRxiv.\nRebecca Z. Fan, Carolina Sportelli, Yanhao Lai, Said S. Salehe, Jennifer R. Pinnell, Jason R. Richardson, Shouqing Luo & Kim Tieu. A partial Drp1 knockout improves autophagy flux independent of mitochondrial function. bioRxiv."
+  },
+  {
+    "objectID": "Publications.html#peer-reviewed-publications",
+    "href": "Publications.html#peer-reviewed-publications",
+    "title": "Publications",
+    "section": "Peer Reviewed Publications",
+    "text": "Peer Reviewed Publications"
+  },
+  {
+    "objectID": "Publications.html#section",
+    "href": "Publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\nYanhao Lai, Rebecca Z. Fan, Harry J. Brown, Said S. Salehe, Ethan K. Tieu & Kim Tieu. DRP1 induces neuroinflammation via transcriptional regulation of NF-ĸB. nature communications."
+  },
+  {
+    "objectID": "Publications.html#section-1",
+    "href": "Publications.html#section-1",
+    "title": "Publications",
+    "section": "2025",
+    "text": "2025\nHarry J. Brown, Rebecca Z. Fan, Riley Bell, Said S. Salehe, Carlos Martínez Martínez, Yanhao Lai & Kim Tieu. Imbalanced mitochondrial dynamics in human PD and α-synuclein mouse brains. Neurobiology of Disease."
+  },
+  {
+    "objectID": "Publications.html#section-2",
+    "href": "Publications.html#section-2",
+    "title": "Publications",
+    "section": "2024",
+    "text": "2024\nRebecca Z. Fan, Carolina Sportelli, Yanhao Lai, Said S. Salehe, Jennifer R. Pinnell, Harry J. Brown, Jason R. Richardson, Shouqing Luo & Kim Tieu. A partial Drp1 knockout improves autophagy flux independent of mitochondrial function. Molecular Neurodegeneration.\nKim Tieu, Said S. Salehe, andHarry J. Brown. Toxin-Induced Animal Models of Parkinson’s Disease. Cold Spring Harbor Perspectives in Medicine"
+  },
+  {
+    "objectID": "Spotlights.html",
+    "href": "Spotlights.html",
+    "title": "Spotlights",
+    "section": "",
+    "text": "Future of Neuroscience: Said Salehe."
+  },
+  {
+    "objectID": "Spotlights.html#career-spotlights",
+    "href": "Spotlights.html#career-spotlights",
+    "title": "Spotlights",
+    "section": "",
+    "text": "Future of Neuroscience: Said Salehe."
+  },
+  {
+    "objectID": "Spotlights.html#research-spotlights",
+    "href": "Spotlights.html#research-spotlights",
+    "title": "Spotlights",
+    "section": "Research Spotlights",
+    "text": "Research Spotlights"
   }
 ]
