@@ -1,12 +1,15 @@
 ---
 title: "Said Salehe"
 about:
-  template: jolla
+  template: trestles # Change 'jolla' to 'trestles'
   image: images/Salehe.jpg
   links:
     - icon: github
       text: Github
       href: https://github.com/salehe70
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/saidssalehe/
     - icon: google-scholar
       text: Google Scholar
       href: https://scholar.google.com/citations?user=oUg8D9oAAAAJ&hl=en&authuser=2
@@ -18,11 +21,19 @@ about:
       href: https://orcid.org/0000-0003-2504-9559
 ---
 
-## PhD Candidate in Brain, Behaviour, & Environment (BBE)
+## Bio
 
-Department of Environmental Health Science
+**Said Salehe** is a scientist and educator working at the intersection of aging biology, computational genomics, and environmental health. Currently an Assistant Lecturer at **Muhimbili University of Health and Allied Sciences (MUHAS)** in Dar Es Salaam, Tanzania, he is completing his PhD at **Florida International University (FIU)** within the Brain, Behavior, and Environment (BBE) program.
 
-Florida International University
+A dual-fellowship alumnus of both the **Fulbright Program** and the **Commonwealth Fellowship**, Said’s academic journey is defined by a commitment to understanding the molecular drivers of neurodegeneration. His doctoral research leverages **computational genomics and systems biology** to investigate how the aging process transitions from healthy to pathological states.
+
+By integrating single-cell trajectory analysis with experimental validation, his work aims to uncover how gene-environment interactions (GxE) drive early neurodegenerative changes. Ultimately, Said aims to translate these insights into **diagnostic biomarkers** and **therapeutic strategies tailored for global health contexts.**
+
+## Affiliations
+
+PhD Cand. [Brain, Behaviour, and Environment](https://stempel.fiu.edu/research/emerging-preeminent-programs/bbe/)
+
+Assistant Lecturer, [Environmental and Occupational Health](https://muhas.ac.tz/public-health-school-3/)
 
 ## Education
 
@@ -32,4 +43,4 @@ MPH-EHS, Florida International University (USA) \| 2018-2020
 
 MPH, University of Aberdeen (U.K) \| 2017-2018
 
-B.Sc EHS, MUHAS (Tanzania) \| 2010-2013
+B.Sc EHS, Muhimbili University of Health and Allied Sciences (Tanzania) \| 2010-2013

@@ -46,21 +46,21 @@
     "href": "index.html",
     "title": "Said Salehe",
     "section": "",
-    "text": "Department of Environmental Health Science\nFlorida International University"
+    "text": "Said Salehe is a scientist and educator working at the intersection of aging biology, computational genomics, and environmental health. Currently an Assistant Lecturer at Muhimbili University of Health and Allied Sciences (MUHAS) in Dar Es Salaam, Tanzania, he is completing his PhD at Florida International University (FIU) within the Brain, Behavior, and Environment (BBE) program.\nA dual-fellowship alumnus of both the Fulbright Program and the Commonwealth Fellowship, Said’s academic journey is defined by a commitment to understanding the molecular drivers of neurodegeneration. His doctoral research leverages computational genomics and systems biology to investigate how the aging process transitions from healthy to pathological states.\nBy integrating single-cell trajectory analysis with experimental validation, his work aims to uncover how gene-environment interactions (GxE) drive early neurodegenerative changes. Ultimately, Said aims to translate these insights into diagnostic biomarkers and therapeutic strategies tailored for global health contexts."
   },
   {
     "objectID": "index.html#phd-candidate-in-brain-behaviour-environment-bbe",
     "href": "index.html#phd-candidate-in-brain-behaviour-environment-bbe",
     "title": "Said Salehe",
-    "section": "",
-    "text": "Department of Environmental Health Science\nFlorida International University"
+    "section": "PhD Candidate in Brain, Behaviour, & Environment (BBE)",
+    "text": "PhD Candidate in Brain, Behaviour, & Environment (BBE)\nDepartment of Environmental Health Science\nFlorida International University"
   },
   {
     "objectID": "index.html#education",
     "href": "index.html#education",
     "title": "Said Salehe",
     "section": "Education",
-    "text": "Education\nPhD (Candidate), Florida International University (USA) | 2021-2026\nMPH-EHS, Florida International University (USA) | 2018-2020\nMPH, University of Aberdeen (U.K) | 2017-2018\nB.Sc EHS, MUHAS (Tanzania) | 2010-2013"
+    "text": "Education\nPhD (Candidate), Florida International University (USA) | 2021-2026\nMPH-EHS, Florida International University (USA) | 2018-2020\nMPH, University of Aberdeen (U.K) | 2017-2018\nB.Sc EHS, Muhimbili University of Health and Allied Sciences (Tanzania) | 2010-2013"
   },
   {
     "objectID": "Grants_Fellowships.html",
@@ -173,5 +173,26 @@
     "title": "Trainings",
     "section": "Planned Trainings",
     "text": "Planned Trainings\n\nStatistical Analysis of Genome Scale Data |2026\nAdvanced Techniques in Molecular Neuroscience |2026\nSingle Cell & Spatial Transcriptomics Analysis |2026\nCSAMA: Statistics and Computing in Genome Data Science |2027"
+  },
+  {
+    "objectID": "index.html#biography",
+    "href": "index.html#biography",
+    "title": "Said Salehe",
+    "section": "",
+    "text": "[Insert your updated research themes and bio here]"
+  },
+  {
+    "objectID": "index.html#bio",
+    "href": "index.html#bio",
+    "title": "Said Salehe",
+    "section": "",
+    "text": "Said Salehe is a scientist and educator working at the intersection of aging biology, computational genomics, and environmental health. Currently an Assistant Lecturer at Muhimbili University of Health and Allied Sciences (MUHAS) in Dar Es Salaam, Tanzania, he is completing his PhD at Florida International University (FIU) within the Brain, Behavior, and Environment (BBE) program.\nA dual-fellowship alumnus of both the Fulbright Program and the Commonwealth Fellowship, Said’s academic journey is defined by a commitment to understanding the molecular drivers of neurodegeneration. His doctoral research leverages computational genomics and systems biology to investigate how the aging process transitions from healthy to pathological states.\nBy integrating single-cell trajectory analysis with experimental validation, his work aims to uncover how gene-environment interactions (GxE) drive early neurodegenerative changes. Ultimately, Said aims to translate these insights into diagnostic biomarkers and therapeutic strategies tailored for global health contexts."
+  },
+  {
+    "objectID": "index.html#affiliations",
+    "href": "index.html#affiliations",
+    "title": "Said Salehe",
+    "section": "Affiliations",
+    "text": "Affiliations\nPhD Cand. Brain, Behaviour, and Environment\nAssistant Lecturer, Environmental and Occupational Health"
   }
 ]
