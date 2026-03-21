@@ -7,6 +7,15 @@ about:
     - icon: github
       text: Github
       href: https://github.com/salehe70
+    - icon: google-scholar
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=oUg8D9oAAAAJ&hl=en&authuser=2
+    - icon: researchgate
+      text: ResearchGate
+      href: https://www.researchgate.net/profile/Said-Salehe?ev=hdr_xprf
+    - icon: orcid
+      text: ORCID
+      href: https://orcid.org/0000-0003-2504-9559
 ---
 
 ## PhD Candidate in Brain, Behaviour, & Environment (BBE)

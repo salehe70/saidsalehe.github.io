@@ -159,5 +159,19 @@
     "title": "Spotlights",
     "section": "Research Spotlights",
     "text": "Research Spotlights"
+  },
+  {
+    "objectID": "Trainings.html#attended-advanced-trainings",
+    "href": "Trainings.html#attended-advanced-trainings",
+    "title": "Trainings",
+    "section": "",
+    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025"
+  },
+  {
+    "objectID": "Trainings.html#planned-trainings",
+    "href": "Trainings.html#planned-trainings",
+    "title": "Trainings",
+    "section": "Planned Trainings",
+    "text": "Planned Trainings\n\nStatistical Analysis of Genome Scale Data |2026\nAdvanced Techniques in Molecular Neuroscience |2026\nSingle Cell & Spatial Transcriptomics Analysis |2026\nCSAMA: Statistics and Computing in Genome Data Science |2027"
   }
 ]
