@@ -10,10 +10,10 @@ title: "Trainings"
 
 ## Planned Trainings
 
--   Statistical Analysis of Genome Scale Data |2026
+-   Statistical Analysis of Genome-Scale Data \|2026
 
--   Advanced Techniques in Molecular Neuroscience |2026
+-   Single Cell & Spatial Transcriptomics Analysis \|2026
 
--   Single Cell & Spatial Transcriptomics Analysis |2026
+-   Advanced Techniques in Molecular Neuroscience \|2027
 
--   CSAMA: Statistics and Computing in Genome Data Science |2027
+-   CSAMA: Statistics and Computing in Genome Data Science \|2027

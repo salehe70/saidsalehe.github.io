@@ -1,7 +1,7 @@
 ---
-title: "Said Salehe"
+title: "Said Salehe, PhD (Cand.)"
 about:
-  template: trestles # Change 'jolla' to 'trestles'
+  template: trestles  # Change 'jolla' or 'trestles' 
   image: images/Salehe.jpg
   links:
     - icon: github
