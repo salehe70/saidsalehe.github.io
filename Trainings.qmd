@@ -2,18 +2,30 @@
 title: "Trainings"
 ---
 
-## Attended Advanced Training's
+## Attended Trainings/Workshops
 
 -   [Computational Genomics CSHL](https://meetings.cshl.edu/courses.aspx?course=C-ECG) \| 2024
 
 -   [RNA-seq data analysis with R/Bioconductor](https://www.physalia-courses.org/courses-workshops/course19/) \| 2025
 
-## Planned Trainings
+-   [Statistical Analysis of Genome-Scale Data](https://meetings.cshl.edu/courses.aspx?course=C-DATA) \|2026
 
--   Statistical Analysis of Genome-Scale Data \|2026
+## Planned Trainings  
 
--   Single Cell & Spatial Transcriptomics Analysis \|2026
+-   [Advanced Techniques in Molecular Neuroscience](https://meetings.cshl.edu/courses.aspx?course=c-atmn) \| 2027
 
--   Advanced Techniques in Molecular Neuroscience \|2027
+-   [Imaging Structure & Function in the Nervous System](https://meetings.cshl.edu/courses.aspx?course=c-imag) \| 2027
 
--   CSAMA: Statistics and Computing in Genome Data Science \|2027
+## Extra Resources 
+
+-   [Single Cell & Spatial Transcriptomics Analysis](https://github.com/navinlabcode/CSHL_workshops) \| CSHL
+
+-   [CSAMA: Statistics and Computing in Genome Data Science](https://csama2026.bioconductor.eu/registration.html) \| Bioconductor
+
+-   [HBC Bioinformatic Training Program](https://hbctraining.github.io/main/)
+
+-   [SIB Swiss Bioinformatic Institute](https://github.com/sib-swiss)
+
+-   [Awesome Single-Cell](https://github.com/seandavi/awesome-single-cell)
+
+## 
