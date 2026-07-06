@@ -4,7 +4,7 @@
     "href": "Trainings.html",
     "title": "Trainings",
     "section": "",
-    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025"
+    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025\nStatistical Analysis of Genome-Scale Data |2026"
   },
   {
     "objectID": "Trainings.html#attended-trainings",
@@ -25,21 +25,21 @@
     "href": "Research Projects.html#the-biology-of-aging",
     "title": "Research",
     "section": "The Biology of Aging",
-    "text": "The Biology of Aging\nAging remains the primary driver of nearly all chronic diseases. My doctoral research investigated the therapeutic potential of partial DRP1 knockout in the aging brain. This work followed two primary trajectories:\n\nElucidating the mechanisms of DRP1-mediated lipid droplet accumulation.\nInvestigating the role of DRP1 in inflammation-driven synaptic pruning.\n\nCurrently, my work focuses on identifying the “molecular inflection points”—the earliest detectable cellular shifts that transition a system from healthy aging to pathological decline pathological aging."
+    "text": "The Biology of Aging\nAging remains the primary driver of nearly all chronic diseases. My doctoral research investigated the therapeutic potential of partial DRP1 knockout in the aging brain. This work followed two primary trajectories:\n\nElucidating the mechanisms of DRP1-mediated lipid droplet accumulation.\nInvestigating the role of DRP1 in inflammation-driven synaptic pruning.\n\nCurrently, my work focuses on identifying the “molecular inflection points”—the earliest detectable cellular shifts that transition a system from healthy aging to pathological aging."
   },
   {
     "objectID": "Research Projects.html#neurodegenerative-diseases-systems-biology",
     "href": "Research Projects.html#neurodegenerative-diseases-systems-biology",
     "title": "Research",
     "section": "Neurodegenerative Diseases & Systems Biology",
-    "text": "Neurodegenerative Diseases & Systems Biology\nA critical barrier to developing disease-modifying therapies is our “snapshot” understanding of pathophysiology; most data capture a single point in a disease’s natural history. To uncover the core biological underpinnings of neurodegeneration, I utilize single-cell trajectory analysis and spatial transcriptomics to reconstruct the temporal and spatial landscapes of disease progression. By integrating these with cellular molecular recording techniques, I aim to determine exactly when and how healthy cells deviate toward a neurodegenerative path. The goal is to identify high-fidelity early diagnostic biomarkers and novel points for therapeutic intervention."
+    "text": "Neurodegenerative Diseases & Systems Biology\nA critical barrier to developing disease-modifying therapies is our “snapshot” understanding of pathophysiology; most data capture a single point in a disease’s natural history. To uncover the core biological underpinnings of neurodegeneration, I plan to utilize single-cell trajectory analysis and spatial omics to reconstruct the temporal and spatial landscapes of disease progression. By integrating these methods with cellular molecular recording techniques, I aim to determine exactly when and how healthy cells deviate toward a neurodegenerative path. The goal is to identify high-fidelity early diagnostic biomarkers and novel points for therapeutic intervention."
   },
   {
     "objectID": "Research Projects.html#gene-environment-interactions-gxe",
     "href": "Research Projects.html#gene-environment-interactions-gxe",
     "title": "Research",
     "section": "Gene-Environment Interactions (GxE)",
-    "text": "Gene-Environment Interactions (GxE)\nGiven that approximately 90% of major chronic diseases are sporadic rather than purely genetic, understanding environmental influence is paramount. My research explores how the “exposome”—including pesticides, industrial chemicals, and heavy metals—interacts with genetic predispositions to accelerate neurodegenerative pathology. I am particularly interested in how these environmental stressors trigger the molecular shifts unique to specific disease or group of disorders, effectively bridging the gap between environmental exposure and clinical symptoms."
+    "text": "Gene-Environment Interactions (GxE)\nGiven that approximately 90% of major chronic diseases are sporadic rather than purely genetic, understanding the environmental influences on disease pathophysiology is critical, especially for public health interventions. I am exploring how the “exposome”—including pesticides, industrial chemicals, and heavy metals—interacts with genetic predispositions to accelerate neurodegenerative pathology. I am particularly interested in how these environmental stressors trigger the molecular shifts unique to specific diseases or groups of disorders, effectively bridging the gap between environmental exposures and clinical symptoms."
   },
   {
     "objectID": "index.html",
@@ -172,7 +172,7 @@
     "href": "Trainings.html#planned-trainings",
     "title": "Trainings",
     "section": "Planned Trainings",
-    "text": "Planned Trainings\n\nStatistical Analysis of Genome-Scale Data |2026\nSingle Cell & Spatial Transcriptomics Analysis |2026\nAdvanced Techniques in Molecular Neuroscience |2027\nCSAMA: Statistics and Computing in Genome Data Science |2027"
+    "text": "Planned Trainings\n\nAdvanced Techniques in Molecular Neuroscience | 2027\nImaging Structure & Function in the Nervous System | 2027"
   },
   {
     "objectID": "index.html#biography",
@@ -194,5 +194,19 @@
     "title": "Said Salehe, PhD (Cand.)",
     "section": "Affiliations",
     "text": "Affiliations\nPhD Cand. Brain, Behaviour, and Environment\nAssistant Lecturer, Environmental and Occupational Health"
+  },
+  {
+    "objectID": "Trainings.html#attended-trainingsworkshops",
+    "href": "Trainings.html#attended-trainingsworkshops",
+    "title": "Trainings",
+    "section": "",
+    "text": "Computational Genomics CSHL | 2024\nRNA-seq data analysis with R/Bioconductor | 2025\nStatistical Analysis of Genome-Scale Data |2026"
+  },
+  {
+    "objectID": "Trainings.html#extra-resources",
+    "href": "Trainings.html#extra-resources",
+    "title": "Trainings",
+    "section": "Extra Resources",
+    "text": "Extra Resources\n\nSingle Cell & Spatial Transcriptomics Analysis | CSHL\nCSAMA: Statistics and Computing in Genome Data Science | Bioconductor\nHBC Bioinformatic Training Program\nSIB Swiss Bioinformatic Institute\nAwesome Single-Cell"
   }
 ]
