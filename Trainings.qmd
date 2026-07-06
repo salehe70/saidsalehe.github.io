@@ -10,13 +10,13 @@ title: "Trainings"
 
 -   [Statistical Analysis of Genome-Scale Data](https://meetings.cshl.edu/courses.aspx?course=C-DATA) \|2026
 
-## Planned Trainings  
+## Planned Trainings
 
 -   [Advanced Techniques in Molecular Neuroscience](https://meetings.cshl.edu/courses.aspx?course=c-atmn) \| 2027
 
 -   [Imaging Structure & Function in the Nervous System](https://meetings.cshl.edu/courses.aspx?course=c-imag) \| 2027
 
-## Extra Resources 
+## Extra Resources
 
 -   [Single Cell & Spatial Transcriptomics Analysis](https://github.com/navinlabcode/CSHL_workshops) \| CSHL
 
